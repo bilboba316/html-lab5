@@ -1,0 +1,211 @@
+/* шрифти */
+@font-face {
+  font-family: "Arimo";
+  font-weight: 400;
+  font-style: normal;
+  src: url("fonts/arimo-regular.eot");
+  src: local("Arimo"),
+       url("fonts/arimo-regular.eot?#iefix") format("embedded-opentype"),
+       url("fonts/arimo-regular.woff") format("woff"),
+       url("fonts/arimo-regular.ttf") format("truetype"),
+       url("fonts/arimo-regular.svg#Arimo") format("svg");
+}
+
+@font-face {
+  font-family: "Arimo";
+  font-weight: 700;
+  font-style: normal;
+  src: url("fonts/arimo-bold.eot");
+  src: local("Arimo Bold"), local("Arimo-Bold"),
+       url("fonts/arimo-bold.eot?#iefix") format("embedded-opentype"),
+       url("fonts/arimo-bold.woff") format("woff"),
+       url("fonts/arimo-bold.ttf") format("truetype"),
+       url("fonts/arimo-bold.svg#Arimo") format("svg");
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px 0 32px;
+  font-family: "Arimo", Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #484848;
+  background: #3a4965;
+}
+
+a { text-decoration: none; }
+
+table {
+  width: 1140px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  table-layout: fixed;
+  box-shadow: 0 0 14px rgba(0, 0, 0, .25);
+}
+
+th, td { padding: 0; text-align: center; font-weight: normal; }
+
+/* кольори */
+.c-std  { --c: #89c331; --s: #79b027; }
+.c-ult  { --c: #f04a56; --s: #df3a46; }
+.c-prem { --c: #20807c; --s: #16736f; }
+
+.title { background: #fafafa; text-transform: uppercase; font-weight: bold; }
+
+/* батони */
+.btn {
+  display: inline-block;
+  height: 49px;
+  border-radius: 5px;
+  border-bottom: 7px solid var(--s, #404040);
+  background: var(--c, #484848);
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  cursor: pointer;
+  transition: filter .2s, transform .2s;
+}
+
+.btn:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+
+.btn:active { transform: translateY(0); filter: brightness(.95); }
+
+/* таблиця */
+.t1 .title { height: 156px; color: #484848; }
+.t1 .title small { display: block; font-size: 18px; line-height: 22px; }
+.t1 .title strong { display: block; font-size: 30px; line-height: 36px; }
+
+.t1 .plan {
+  height: 70px;
+  background: var(--c);
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.t1 .plan--ult { font-size: 30px; }
+
+.t1 .price {
+  height: 86px;
+  padding-top: 6px;
+  vertical-align: top;
+  background-color: #fafafa;
+  color: #484848;
+  white-space: nowrap;
+}
+
+.price__big {
+  display: inline-block;
+  vertical-align: top;
+  font-size: 60px;
+  line-height: 70px;
+  font-weight: bold;
+}
+
+.price__side {
+  display: inline-block;
+  vertical-align: top;
+  margin: 12px 0 0 3px;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.price__cents { display: block; font-size: 24px; line-height: 24px; font-weight: bold; }
+.price__per   { display: block; font-size: 18px; line-height: 18px; }
+
+.t1 tbody .row th,
+.t1 tbody .row td { height: 69px; text-transform: uppercase; }
+
+.t1 .row--odd  > * { background-color: #f2f2f2; }
+.t1 .row--even > * { background-color: #e3e3e3; }
+
+.label i {
+  margin-right: 13px;
+  font-size: 24px;
+  vertical-align: middle;
+  color: #8c8c8c;
+}
+
+.label span { vertical-align: middle; }
+
+/* тіні між колонками */
+.sep-l { background-image: linear-gradient(to right, rgba(0, 0, 0, .1), rgba(0, 0, 0, 0) 4px); }
+.sep-r { background-image: linear-gradient(to left,  rgba(0, 0, 0, .1), rgba(0, 0, 0, 0) 4px); }
+
+.t1 .btns { height: 110px; vertical-align: top; padding-top: 31px; background-color: #eee; }
+.t1 .btns--contact { background-color: #ddd; padding-top: 32px; }
+.t1 .btns--ult { background-color: #f4f4f4; padding-top: 32px; }
+
+.t1 .btn {
+  width: 192px;
+  padding-top: 8px;
+  line-height: 34px;
+  font-size: 16px;
+}
+
+.t1 .btn--contact { --c: #484848; --s: #404040; font-size: 17px; }
+
+/* таблиця 2*/
+.t2 .title { height: 110px; color: #484848; }
+.t2 .title small { display: block; font-size: 15px; line-height: 20px; }
+.t2 .title strong { display: block; font-size: 20px; line-height: 26px; }
+
+.t2 .head { height: 110px; vertical-align: top; padding-top: 32px; }
+.t2 .head i { display: block; height: 24px; font-size: 24px; line-height: 24px; color: #8c8c8c; }
+.t2 .head span {
+  display: block;
+  margin-top: 8px;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.col-a { background-color: #e3e3e3; }
+.col-b { background-color: #f2f2f2; }
+
+.t2 .plan {
+  height: 166px;
+  padding-top: 11px;
+  vertical-align: top;
+  background-color: var(--c);
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.plan__name { display: block; font-size: 24px; line-height: 30px; }
+
+.plan__price { display: block; margin-top: 9px; font-size: 36px; line-height: 40px; }
+.plan__price sup { font-size: 18px; vertical-align: top; line-height: 24px; position: relative; top: 2px; }
+.plan__price small { font-size: 14px; margin-left: 3px; }
+
+.t2 .btn {
+  --c: #414141; --s: #343434;
+  width: 144px;
+  height: 41px;
+  margin-top: 17px;
+  border-bottom-width: 5px;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 36px;
+}
+
+.t2 .cell {
+  height: 166px;
+  font-size: 16px;
+  line-height: 24px;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+/* тінь під строками */
+.sh { background-image: linear-gradient(to top, rgba(0, 0, 0, .11), rgba(0, 0, 0, 0) 4px); }
+
+body.page2 { padding-top: 30px; }
